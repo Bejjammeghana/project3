@@ -1,0 +1,450 @@
+<style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* 🔷 Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #004080;
+            padding: 15px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar .logo {
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links li a:hover {
+            color: #fdd835;
+        }
+
+        /* 🔷 Hero Section */
+   .hero {
+  background: url('images/bulb.jpeg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding-top: 80px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 2.5rem;
+  border-radius: 20px;
+  max-width: 700px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Orbitron', sans-serif;
+  color: #fff;
+}
+
+.hero-content:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #00ffe7, #5b8eff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.hero-content p {
+  font-size: 1.4rem;
+  line-height: 1.6;
+  letter-spacing: 1px;
+  color: #ffd700; /* Bright Gold */
+}
+
+.hero-image {
+  width: 100px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+        /* 🔷 About Section */
+        body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .about-section {
+      padding: 60px 20px;
+      background-color: #fff;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    h2, h3 {
+      text-align: center;
+      color: #1e2a38;
+      margin-bottom: 30px;
+    }
+
+    .item-box {
+      background: #e8f0fe;
+      margin-bottom: 15px;
+      padding: 15px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .item-box:hover {
+      transform: translateY(-4px);
+    }
+
+    .item-small {
+      display: block;
+      margin-top: 6px;
+      color: #6c757d;
+      font-size: 0.9rem;
+    }
+
+    .workshop-title {
+      font-weight: bold;
+      color: #1d3557;
+      font-size: 1.1rem;
+    }
+
+    .workshop-person {
+      margin-top: 4px;
+      font-style: italic;
+      color: #555;
+    }
+
+    @media (max-width: 600px) {
+      .about-section {
+        padding: 30px 15px;
+      }
+
+      .item-box {
+        font-size: 0.95rem;
+        padding: 12px 15px;
+      }
+    }   
+/* speaker section */
+body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9fbfd;
+      margin: 0;
+      padding: 0;
+    }
+
+    .speakers-section {
+      padding: 60px 20px;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      color: #2c3e50;
+      margin-bottom: 40px;
+    }
+
+    .speaker-card {
+      display: flex;
+      align-items: center;
+      background-color: #f0f4ff;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 1000px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .speaker-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .speaker-card.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .speaker-img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 0 30px;
+      border: 4px solid #dfe9f5;
+    }
+
+    .speaker-details {
+      text-align: left;
+      flex: 1;
+    }
+
+    .speaker-details h3 {
+      margin: 0 0 10px;
+      font-size: 1.6rem;
+      color: #1a202c;
+    }
+
+    .talk-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #0056b3;
+      margin-bottom: 10px;
+    }
+
+    .profile {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .speaker-card,
+      .speaker-card.reverse {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .speaker-img {
+        margin: 0 0 20px;
+      }
+
+      .speaker-details {
+        text-align: center;
+      }
+    }    
+body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    .schedule-section {
+      padding: 60px 20px;
+      background-color: #fff;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      color: #2c3e50;
+      margin-bottom: 40px;
+    }
+
+    .day-schedule {
+      margin-bottom: 50px;
+    }
+
+    .day-schedule h3 {
+      font-size: 1.8rem;
+      color: #1e3a5f;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #fff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+      padding: 15px;
+      border-bottom: 1px solid #e0e0e0;
+      text-align: left;
+    }
+
+    .schedule-table th {
+      background-color: #1e3a5f;
+      color: #fff;
+      font-size: 1.05rem;
+    }
+
+    .schedule-table tbody tr:nth-child(even) {
+      background-color: #f0f4f8;
+    }
+
+    .schedule-table tbody tr:hover {
+      background-color: #e1ecff;
+    }
+
+    @media (max-width: 768px) {
+      .schedule-table th, .schedule-table td {
+        padding: 10px;
+        font-size: 0.95rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+/* venue section */
+  body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f7fb;
+      color: #333;
+    }
+
+    .venue-section {
+      padding: 60px 20px;
+      background-color: #fff;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      color: #1e3a5f;
+      margin-bottom: 40px;
+    }
+
+    .venue-flex {
+      display: flex;
+      align-items: flex-start;
+      gap: 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .venue-image img {
+      max-width: 100%;
+      max-height:75%;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .venue-details {
+      flex: 1;
+      background-color: #f8fafd;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    }
+
+    .venue-details h3 {
+      color: #2c3e50;
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    .venue-details p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .venue-details strong {
+      color: #1a237e;
+    }
+
+    .venue-details ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .venue-details ul li {
+      margin-bottom: 8px;
+      list-style-type: disc;
+    }
+
+    @media (max-width: 768px) {
+      .venue-flex {
+        flex-direction: column;
+        gap: 25px;
+      }
+
+      .venue-details {
+        padding: 20px;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+ /* 🔷 CTA Section */
+        .cta-section {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .cta-section h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .register-btn {
+            background-color: #fdd835;
+            color: #004080;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .register-btn:hover {
+            background-color: #ffe75c;
+        }
+
+        /* 🔷 Footer */
+        footer {
+            background-color: #002d5a;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Du Payment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e0e7ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .payment-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            width: 350px;
+        }
+
+        .payment-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .payment-box label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .payment-box input[type="text"],
+        .payment-box input[type="email"],
+        .payment-box input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        .payment-box button {
+            width: 100%;
+            padding: 10px;
+            background: #38b000;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .payment-box button:hover {
+            background: #2d8600;
+        }
+    </style>
+</head>
+<body>
+
+<div class="payment-box">
+    <h2> Payment</h2>
+    <form method="POST" action="sucess.php">
+        <label>Recipient Name:</label>
+        <input type="text" name="name" placeholder="Enter recipient name">
+
+        <label>Recipient Email:</label>
+        <input type="email" name="email" placeholder="Enter recipient email">
+
+        <label>Amount (INR):</label>
+        <input type="number" name="amount" value="100" required>
+
+        <button type="submit">Pay Now</button>
+    </form>
+</div>
+
+</body>
+</html>
